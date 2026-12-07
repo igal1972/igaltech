@@ -10,6 +10,7 @@ export type Service = {
   slug: string
   icon: LucideIcon
   title: string
+  landingTitle: string
   short: string
   image: string
   intro: string
@@ -21,6 +22,7 @@ export const services: Service[] = [
   {
     slug: "computers",
     icon: Monitor,
+    landingTitle: "טכנאי מחשבים ורשתות לבית ולעסק",
     title: "מחשבים, רשתות ושרתים",
     short: "אבחון ותחזוקה של מחשבים ותחנות עבודה, הקמה וניהול של רשתות ו-Wi-Fi, והתקנת שרתים לבית ולעסק.",
     image: "/images/computers.webp",
@@ -50,6 +52,7 @@ export const services: Service[] = [
   {
     slug: "ip-infrastructure",
     icon: Cable,
+    landingTitle: "התקנת נקודות רשת ותשתיות תקשורת IP",
     title: "תשתיות תקשורת IP",
     short: "הקמת תשתיות תקשורת מובנות, נקודות רשת, ארונות תקשורת וכבילת נחושת וסיב אופטי.",
     image: "/images/ip.webp",
@@ -73,6 +76,7 @@ export const services: Service[] = [
   {
     slug: "security-cameras",
     icon: Cctv,
+    landingTitle: "התקנת מצלמות אבטחה לבית ולעסק",
     title: "מצלמות אבטחה",
     short: "התקנת מערכות מצלמות אבטחה איכותיות עם צפייה מרחוק מהנייד והקלטה מקומית ובענן.",
     image: "/images/cameras.webp",
@@ -96,6 +100,7 @@ export const services: Service[] = [
   {
     slug: "cloud-backup",
     icon: CloudUpload,
+    landingTitle: "גיבוי בענן לעסקים ושחזור קבצים",
     title: "גיבוי בענן",
     short: "פתרונות גיבוי אוטומטיים ומאובטחים בענן, לשחזור מהיר של מידע עסקי קריטי בכל רגע.",
     image: "/images/cloud.webp",
