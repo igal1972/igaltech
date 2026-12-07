@@ -24,17 +24,21 @@ export async function generateMetadata({
   const { slug } = await params
   const service = getService(slug)
   if (!service) return { title: "התחום לא נמצא" }
+  const title = `${service.landingTitle} ${siteConfig.serviceArea}`
+  const description = `${service.short} שירות ${siteConfig.serviceArea}.`
   return {
-    title: service.title,
-    description: service.intro,
+    title,
+    description,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
       type: "website",
       locale: "he_IL",
       url: `/services/${service.slug}`,
-      title: service.title,
-      description: service.intro,
+      title,
+      description,
+      images: [service.image],
     },
+    twitter: { card: "summary_large_image", title, description, images: [service.image] },
   }
 }
 
@@ -78,7 +82,7 @@ export default async function ServicePage({
                 <Icon className="size-7" />
               </span>
               <h1 className="mt-6 text-balance font-heading text-4xl font-bold leading-tight text-foreground md:text-5xl">
-                {service.title}
+                {service.landingTitle} {siteConfig.serviceArea}
               </h1>
               <p className="mt-5 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
                 {service.intro}
