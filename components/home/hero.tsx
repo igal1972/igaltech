@@ -54,8 +54,8 @@ export function Hero() {
         <div className="relative">
           <div className="relative aspect-4/3 overflow-hidden rounded-2xl border border-border shadow-xl shadow-primary/5">
             <Image
-              src="/hero-it.webp"
-              alt={`תחנות עבודה וארון תקשורת מסודר עם כבילת רשת ושרתים — שירותי מחשוב ותקשורת לעסקים ${siteConfig.serviceArea}`}
+              src="/images/rack-technician.webp"
+              alt="טכנאי בודק חיבורי רשת בארון תקשורת משרדי"
               fill
               priority
               fetchPriority="high"
