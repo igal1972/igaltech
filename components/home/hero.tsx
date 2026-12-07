@@ -54,8 +54,8 @@ export function Hero() {
         <div className="relative">
           <div className="relative aspect-4/3 overflow-hidden rounded-2xl border border-border shadow-xl shadow-primary/5">
             <Image
-              src="/images/rack-technician.webp"
-              alt="טכנאי בודק חיבורי רשת בארון תקשורת משרדי"
+              src="/images/integrated-workbench.webp"
+              alt="עמדת עבודה עם מחשב פתוח לתיקון, מצלמת אבטחה, מתג תקשורת ושרת גיבוי"
               fill
               priority
               fetchPriority="high"
